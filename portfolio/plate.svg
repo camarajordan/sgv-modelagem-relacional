@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 260" width="540" height="260" role="img" aria-label="Fig. 05 — Modelo relacional 3FN do Sistema de Gestão de Vendas (MySQL + Colab)">
+  <defs>
+    <pattern id="grid20" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(24,21,16,0.055)" stroke-width="1"/>
+    </pattern>
+    <filter id="risoGrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="53" result="noise"/>
+      <feColorMatrix in="noise" type="matrix"
+        values="0 0 0 0 0.94
+                0 0 0 0 0.92
+                0 0 0 0 0.87
+                0 0 0 0.14 0" result="specks"/>
+      <feComposite in="specks" in2="SourceGraphic" operator="atop"/>
+    </filter>
+  </defs>
+
+  <rect width="540" height="260" fill="#eae5da"/>
+  <rect width="540" height="260" fill="url(#grid20)"/>
+  <rect x="0.5" y="0.5" width="539" height="259" fill="none" stroke="rgba(24,21,16,0.14)" stroke-width="1"/>
+
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <!-- Relacionamentos 1:N -->
+    <line x1="128" y1="60" x2="156" y2="60" stroke="#181715" stroke-width="0.9"/>
+    <text x="132" y="55" font-size="8" fill="#5c5850">1</text>
+    <text x="148" y="55" font-size="8" fill="#5c5850">N</text>
+
+    <line x1="208" y1="90" x2="208" y2="112" stroke="#181715" stroke-width="0.9"/>
+    <text x="213" y="100" font-size="8" fill="#5c5850">1</text>
+    <text x="213" y="110" font-size="8" fill="#5c5850">N</text>
+
+    <line x1="264" y1="146" x2="294" y2="146" stroke="#181715" stroke-width="0.9"/>
+    <text x="268" y="141" font-size="8" fill="#5c5850">1</text>
+    <text x="285" y="141" font-size="8" fill="#5c5850">N</text>
+
+    <line x1="404" y1="146" x2="430" y2="146" stroke="#181715" stroke-width="0.9"/>
+    <text x="408" y="141" font-size="8" fill="#5c5850">N</text>
+    <text x="421" y="141" font-size="8" fill="#5c5850">1</text>
+
+    <line x1="128" y1="184" x2="156" y2="162" stroke="#181715" stroke-width="0.9"/>
+    <text x="132" y="176" font-size="8" fill="#5c5850">1</text>
+    <text x="147" y="160" font-size="8" fill="#5c5850">N</text>
+
+    <!-- LOCALIDADES -->
+    <rect x="24" y="34" width="104" height="54" fill="rgba(24,21,16,0.025)" stroke="#181715" stroke-width="0.9"/>
+    <line x1="24" y1="52" x2="128" y2="52" stroke="rgba(24,21,16,0.35)" stroke-width="0.7"/>
+    <text x="76" y="46" text-anchor="middle" font-size="8.5" font-weight="600" fill="#181715">LOCALIDADES</text>
+    <text x="32" y="66" font-size="7.8" fill="#4e4b45">PK id_localidade</text>
+    <text x="32" y="79" font-size="7.8" fill="#5c5850">cidade, uf</text>
+
+    <!-- CLIENTES -->
+    <rect x="156" y="34" width="108" height="56" fill="rgba(24,21,16,0.025)" stroke="#181715" stroke-width="0.9"/>
+    <line x1="156" y1="52" x2="264" y2="52" stroke="rgba(24,21,16,0.35)" stroke-width="0.7"/>
+    <text x="210" y="46" text-anchor="middle" font-size="8.5" font-weight="600" fill="#181715">CLIENTES</text>
+    <text x="164" y="66" font-size="7.8" fill="#4e4b45">PK id_cliente</text>
+    <text x="164" y="79" font-size="7.8" fill="#5c5850">FK id_localidade</text>
+
+    <!-- FUNCIONARIOS -->
+    <rect x="24" y="156" width="104" height="56" fill="rgba(24,21,16,0.025)" stroke="#181715" stroke-width="0.9"/>
+    <line x1="24" y1="174" x2="128" y2="174" stroke="rgba(24,21,16,0.35)" stroke-width="0.7"/>
+    <text x="76" y="168" text-anchor="middle" font-size="8.5" font-weight="600" fill="#181715">FUNCIONARIOS</text>
+    <text x="32" y="188" font-size="7.8" fill="#4e4b45">PK id_funcionario</text>
+    <text x="32" y="201" font-size="7.8" fill="#5c5850">cargo, salario</text>
+
+    <!-- VENDAS (bloco focal poroso) -->
+    <rect x="156" y="112" width="108" height="68" fill="#242321" filter="url(#risoGrain)"/>
+    <rect x="156" y="112" width="108" height="68" fill="none" stroke="#181715" stroke-width="0.9"/>
+    <line x1="156" y1="132" x2="264" y2="132" stroke="rgba(241,237,228,0.3)" stroke-width="0.7"/>
+    <text x="210" y="125" text-anchor="middle" font-size="9" font-weight="600" fill="#f1ede4">VENDAS</text>
+    <text x="164" y="147" font-size="7.8" fill="rgba(241,237,228,0.88)">PK id_venda</text>
+    <text x="164" y="160" font-size="7.8" fill="rgba(241,237,228,0.78)">FK id_cliente</text>
+    <text x="164" y="172" font-size="7.8" fill="rgba(241,237,228,0.78)">FK id_funcionario</text>
+
+    <!-- ITENS_SAIDA -->
+    <rect x="294" y="116" width="110" height="60" fill="rgba(24,21,16,0.025)" stroke="#181715" stroke-width="0.9"/>
+    <line x1="294" y1="134" x2="404" y2="134" stroke="rgba(24,21,16,0.35)" stroke-width="0.7"/>
+    <text x="349" y="128" text-anchor="middle" font-size="8.5" font-weight="600" fill="#181715">ITENS_SAIDA</text>
+    <text x="302" y="148" font-size="7.8" fill="#4e4b45">FK id_venda</text>
+    <text x="302" y="161" font-size="7.8" fill="#4e4b45">FK id_produto, qtd</text>
+
+    <!-- PRODUTOS -->
+    <rect x="430" y="116" width="88" height="60" fill="rgba(24,21,16,0.025)" stroke="#181715" stroke-width="0.9"/>
+    <line x1="430" y1="134" x2="518" y2="134" stroke="rgba(24,21,16,0.35)" stroke-width="0.7"/>
+    <text x="474" y="128" text-anchor="middle" font-size="8.5" font-weight="600" fill="#181715">PRODUTOS</text>
+    <text x="438" y="148" font-size="7.8" fill="#4e4b45">PK id_produto</text>
+    <text x="438" y="161" font-size="7.8" fill="#5c5850">preco, estoque</text>
+
+    <!-- Nota requisitos -->
+    <rect x="308" y="34" width="210" height="36" fill="rgba(24,21,16,0.05)" stroke="#181715" stroke-width="0.9"/>
+    <text x="413" y="49" text-anchor="middle" font-size="8.5" font-weight="600" fill="#181715">36 requisitos (Q1–Q36)</text>
+    <text x="413" y="62" text-anchor="middle" font-size="7.8" fill="#4e4b45">8 tabelas MySQL + Pandas no Colab</text>
+
+    <text x="24" y="242" font-size="9.5" fill="#5c5850">
+      Fig. 05 — Modelo relacional 3FN do Sistema de Gestão de Vendas (MySQL + Colab).
+    </text>
+  </g>
+</svg>
