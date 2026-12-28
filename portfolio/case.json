@@ -110,84 +110,93 @@
   "demo": null,
   "downloads": [
     {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional.pdf",
-      "label": "Etapa 3 — t1_12630180_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional.pdf",
-      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional.pdf",
-      "kind": "Entrega da etapa",
-      "size": 461875,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-BD-SGV.pdf",
-      "label": "Etapa 1 — t1_12239020_Projeto BD SGV.pdf",
-      "fileName": "Projeto-BD-SGV.pdf",
-      "kind": "Entrega da etapa",
-      "size": 115216,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional-4.pdf",
-      "label": "Etapa 2 — t1_12485562_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional-4.pdf",
-      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional-4.pdf",
-      "kind": "Entrega da etapa",
-      "size": 401740,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_ETAPA4.docx",
-      "label": "Etapa 4 — t1_12853968_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional_ETAPA4.docx",
-      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_ETAPA4.docx",
-      "kind": "Entrega da etapa",
-      "size": 334393,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
-      "label": "Etapa 4 — t1_12853969_CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
-      "fileName": "CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
-      "kind": "Entrega da etapa",
-      "size": 4696,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/POPULACAO_BANCO_SISTEMA-VENDAS.sql",
-      "label": "Etapa 4 — t1_12853970_POPULACAO_BANCO_SISTEMA-VENDAS.sql",
-      "fileName": "POPULACAO_BANCO_SISTEMA-VENDAS.sql",
-      "kind": "Entrega da etapa",
-      "size": 4956,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/QUERYS_FUNCOES.sql",
-      "label": "Etapa 4 — t1_12853971_QUERYS_FUNCOES.sql",
-      "fileName": "QUERYS_FUNCOES.sql",
-      "kind": "Entrega da etapa",
-      "size": 5258,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
-      "label": "Notebook para inspeção — t1_13022220_NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
-      "fileName": "NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
-      "kind": "Notebook redigido",
-      "size": 24225,
-      "external": true
-    },
-    {
       "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_FINAL.pdf",
-      "label": "Etapa 5 — t1_13022222_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional_FINAL.pdf",
+      "label": "Etapa 5 — Documento executivo final (SGV)",
       "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_FINAL.pdf",
-      "kind": "Entrega da etapa",
+      "kind": "Entrega final — Documento executivo",
       "size": 581219,
       "external": true
     },
     {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Querys_Etapa4.pdf",
+      "href": null,
+      "label": "Etapa 3 — t1_12630180_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional.pdf",
+      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional.pdf",
+      "kind": "Entrega da etapa",
+      "size": 461875,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 1 — t1_12239020_Projeto BD SGV.pdf",
+      "fileName": "Projeto-BD-SGV.pdf",
+      "kind": "Entrega da etapa",
+      "size": 115216,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 2 — t1_12485562_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional-4.pdf",
+      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional-4.pdf",
+      "kind": "Entrega da etapa",
+      "size": 401740,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_12853968_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional_ETAPA4.docx",
+      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_ETAPA4.docx",
+      "kind": "Entrega da etapa",
+      "size": 334393,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_12853969_CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
+      "fileName": "CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
+      "kind": "Entrega da etapa",
+      "size": 4696,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_12853970_POPULACAO_BANCO_SISTEMA-VENDAS.sql",
+      "fileName": "POPULACAO_BANCO_SISTEMA-VENDAS.sql",
+      "kind": "Entrega da etapa",
+      "size": 4956,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_12853971_QUERYS_FUNCOES.sql",
+      "fileName": "QUERYS_FUNCOES.sql",
+      "kind": "Entrega da etapa",
+      "size": 5258,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Notebook para inspeção — t1_13022220_NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
+      "fileName": "NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
+      "kind": "Notebook redigido",
+      "size": 24225,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
       "label": "Etapa 5 — t1_13022225_Querys_Etapa4.pdf",
       "fileName": "Querys_Etapa4.pdf",
       "kind": "Entrega da etapa",
       "size": 851277,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ]
 }
